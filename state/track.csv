@@ -114,7 +114,7 @@ date,ticker,cross,action,score,sentiment,close,ret_5d,ret_10d
 2026-11-25,FRMI,golden,BUY,2,,1.9950,34.34,5.76
 2026-11-25,SPCX,golden,BUY,3,,127.4400,8.87,9.24
 2026-11-27,NVDA,dead,SELL,1,,150.4900,-7.76,-15.26
-2026-11-30,AAPL,dead,SELL,2,,354.0000,-1.28,
+2026-11-30,AAPL,dead,SELL,2,,354.0000,-1.28,-6.03
 2026-12-03,AMZN,dead,SELL,3,,258.7800,-3.44,
 2026-12-03,BMNR,dead,SELL,1,,13.1700,-11.54,
 2026-12-03,GOOG,dead,SELL,2,,287.7400,-6.74,
@@ -129,7 +129,7 @@ date,ticker,cross,action,score,sentiment,close,ret_5d,ret_10d
 2026-12-04,SOXL,dead,SELL,2,,38.2000,-11.70,
 2026-12-04,SPCX,dead,SELL,2,,132.0100,9.66,
 2026-12-04,TSM,dead,SELL,2,,358.4100,-7.66,
-2026-12-07,AAPL,golden,BUY,1,,349.4600,,
+2026-12-07,AAPL,golden,BUY,1,,349.4600,-4.80,
 2026-12-08,GLD,dead,SELL,2,,344.6100,,
 2026-12-09,AMZN,golden,BUY,2,,257.5500,,
 2026-12-09,BMNR,golden,BUY,3,,12.5000,,
@@ -150,3 +150,11 @@ date,ticker,cross,action,score,sentiment,close,ret_5d,ret_10d
 2026-12-11,SOXL,golden,BUY,3,,33.7300,,
 2026-12-11,TSM,golden,BUY,3,,330.9700,,
 2026-12-11,VOO,dead,SELL,2,,648.4300,,
+2026-12-14,BMNR,dead,SELL,2,,11.3100,,
+2026-12-14,GOOG,dead,SELL,2,,263.0400,,
+2026-12-14,INTC,dead,SELL,2,,51.8600,,
+2026-12-14,IREN,dead,SELL,2,,11.5400,,
+2026-12-14,JEPQ,dead,SELL,2,,52.2400,,
+2026-12-14,NVDA,dead,SELL,3,,123.6200,,
+2026-12-14,SOXL,dead,SELL,2,,30.7100,,
+2026-12-14,TSLA,golden,BUY,2,,362.5700,,
