@@ -130,7 +130,7 @@ date,ticker,cross,action,score,sentiment,close,ret_5d,ret_10d
 2026-12-04,SPCX,dead,SELL,2,,132.0100,9.66,
 2026-12-04,TSM,dead,SELL,2,,358.4100,-7.66,
 2026-12-07,AAPL,golden,BUY,1,,349.4600,-4.80,
-2026-12-08,GLD,dead,SELL,2,,344.6100,,
+2026-12-08,GLD,dead,SELL,2,,344.6100,-1.59,
 2026-12-09,AMZN,golden,BUY,2,,257.5500,,
 2026-12-09,BMNR,golden,BUY,3,,12.5000,,
 2026-12-09,NVDA,golden,BUY,3,,132.8200,,
@@ -158,3 +158,4 @@ date,ticker,cross,action,score,sentiment,close,ret_5d,ret_10d
 2026-12-14,NVDA,dead,SELL,3,,123.6200,,
 2026-12-14,SOXL,dead,SELL,2,,30.7100,,
 2026-12-14,TSLA,golden,BUY,2,,362.5700,,
+2026-12-15,TSM,dead,SELL,3,,317.4100,,
